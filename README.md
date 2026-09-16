@@ -21,7 +21,7 @@ I approach development the same way I approach everything else: solve the proble
 
 ### Current Focus
 
-- 🔭 Building **Deductly**
+- 🔭 Building **Deduckly**
 - 🌱 Deepening backend expertise with FastAPI and system design
 - ⚙️ Improving performance, scalability, and API architecture
 
