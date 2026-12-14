@@ -173,9 +173,6 @@ Areas of focus:
 </p>
 
 
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=AlexJc23&bg_color=0B1120&color=94A3B8&line=3B82F6&point=FFFFFF&area=true&hide_border=true" alt="GitHub contribution activity"/>
-</p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=AlexJc23&label=Profile%20Views&color=2563EB&style=flat-square" alt="Profile views"/>
