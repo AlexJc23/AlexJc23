@@ -154,6 +154,25 @@ Areas of focus:
 
 ## GitHub Activity
 
+
+<p align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/AlexJc23/AlexJc23/output/github-snake-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/AlexJc23/AlexJc23/output/github-snake.svg"
+    />
+    <img
+      alt="GitHub contribution snake animation"
+      src="https://raw.githubusercontent.com/AlexJc23/AlexJc23/output/github-snake.svg"
+    />
+  </picture>
+</p>
+
+
 <p align="center">
   <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=AlexJc23&bg_color=0B1120&color=94A3B8&line=3B82F6&point=FFFFFF&area=true&hide_border=true" alt="GitHub contribution activity"/>
 </p>
